@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengingat Ibadah Jumat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="app-card" class="card">
+            <!-- Langkah 1: Pertanyaan Hari Jumat -->
+            <div id="step-1" class="step active">
+                <h2>Apakah hari ini Jumat?</h2>
+                <div class="btn-group">
+                    <button id="btn-jumat-ya" class="btn btn-primary">Ya</button>
+                    <button id="btn-jumat-tidak" class="btn btn-secondary">Tidak</button>
+                </div>
+            </div>
+
+            <!-- Langkah 2: Ajakan ke Masjid -->
+            <div id="step-2" class="step hidden">
+                <h2>Ayo pergi ke masjid!</h2>
+                <div class="btn-group">
+                    <button id="btn-lets-go" class="btn btn-primary">Oke, Let's Go!</button>
+                    <button id="btn-malas" class="btn btn-danger">Malas</button>
+                </div>
+            </div>
+
+            <!-- Langkah 3: Jika Memilih Malas -->
+            <div id="step-3-malas" class="step hidden">
+                <p class="reminder-text">
+                    Sekadar mengingatkan, salat Jumat adalah kewajiban bagi laki-laki muslim yang sudah balig dan tidak ada uzur. Yuk, jangan sampai terlewat!
+                </p>
+                <div class="btn-group vertical">
+                    <button id="btn-maps" class="btn btn-primary">Infokan Masjid Terdekat</button>
+                    <button id="btn-halangan" class="btn btn-secondary">Sedang Ada Halangan</button>
+                </div>
+            </div>
+
+            <!-- Langkah 4: Input Alasan Halangan -->
+            <div id="step-4-alasan" class="step hidden">
+                <h3>Apa halangannya?</h3>
+                <textarea id="input-alasan" rows="3" placeholder="Tuliskan alasanmu di sini..."></textarea>
+                <button id="btn-kirim-alasan" class="btn btn-primary">Kirim Alasan</button>
+            </div>
+
+            <!-- Langkah Akhir: Pesan Penutup (End) -->
+            <div id="step-end" class="step hidden">
+                <h2 id="end-message"></h2>
+                <button id="btn-reset" class="btn btn-outline">Ulangi dari Awal</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
